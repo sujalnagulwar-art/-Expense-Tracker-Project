@@ -1,0 +1,7 @@
+__pycache__/
+*.log
+expenses.json
+expenses.csv
+
+.DS_Store
+budget.json
